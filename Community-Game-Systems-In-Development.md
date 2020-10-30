@@ -433,7 +433,7 @@ No extra modules required.
 
 Note - Initial release is nearly complete. Just working with creators of Dusk City Outlaws to get approval on a few things! Once done, will make everything public.		
 
-```	
+---
 
 ## Chronicle System
 * **Author**: Kirlian Silvestre (Kirlian#1814 on Discord)
@@ -449,7 +449,6 @@ Unofficial implementation for Green Ronin's Chronicle System, including characte
 Note: It is still incomplete and unusable, but you can follow the development.
 
 ```	
-
 ```		
 
 # Appendix	
