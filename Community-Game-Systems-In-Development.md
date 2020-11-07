@@ -433,7 +433,7 @@ Note - Initial release is nearly complete. Just working with creators of Dusk Ci
 Unofficial implementation for Green Ronin's Chronicle System, including character, npc, house, equipments, abilities and qualities sheets.
 Note: It is still incomplete and unusable, but you can follow the development.
 
----
+---	
 
 ## Talisman Adventures	
 * **Author**: HappySteve (shteff#8724)
